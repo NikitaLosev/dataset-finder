@@ -1,0 +1,104 @@
+{
+ "pairs": 837,
+ "judges": {
+  "fable-5.2": {
+   "curator": "Лосев",
+   "labeled": 837,
+   "missing": 0,
+   "invalid": 0,
+   "distribution": {
+    "0": 155,
+    "1": 286,
+    "2": 396
+   }
+  },
+  "opus-5.5": {
+   "curator": "Фадеев",
+   "labeled": 837,
+   "missing": 0,
+   "invalid": 0,
+   "distribution": {
+    "0": 132,
+    "1": 307,
+    "2": 398
+   }
+  },
+  "sonnet-5.5": {
+   "curator": "Глухов",
+   "labeled": 837,
+   "missing": 0,
+   "invalid": 0,
+   "distribution": {
+    "0": 151,
+    "1": 204,
+    "2": 482
+   }
+  },
+  "haiku-5.5": {
+   "curator": "Данилов",
+   "labeled": 837,
+   "missing": 0,
+   "invalid": 0,
+   "distribution": {
+    "0": 132,
+    "1": 240,
+    "2": 465
+   }
+  }
+ },
+ "complete_pairs": 837,
+ "fleiss_kappa": 0.7296343301925682,
+ "pairwise": [
+  {
+   "pair": "fable-5.2 vs opus-5.5",
+   "weighted kappa": 0.9234765028940811,
+   "exact agreement": 0.9151732377538829
+  },
+  {
+   "pair": "fable-5.2 vs sonnet-5.5",
+   "weighted kappa": 0.8288685285988844,
+   "exact agreement": 0.7968936678614098
+  },
+  {
+   "pair": "fable-5.2 vs haiku-5.5",
+   "weighted kappa": 0.8535927133700664,
+   "exact agreement": 0.8327359617682198
+  },
+  {
+   "pair": "opus-5.5 vs sonnet-5.5",
+   "weighted kappa": 0.816295201915371,
+   "exact agreement": 0.7909199522102748
+  },
+  {
+   "pair": "opus-5.5 vs haiku-5.5",
+   "weighted kappa": 0.8372196835316644,
+   "exact agreement": 0.8219832735961768
+  },
+  {
+   "pair": "sonnet-5.5 vs haiku-5.5",
+   "weighted kappa": 0.8799946604965738,
+   "exact agreement": 0.8614097968936678
+  }
+ ],
+ "consensus_distribution": {
+  "0": 133,
+  "1": 241,
+  "2": 463
+ },
+ "unanimous_share": 0.7060931899641577,
+ "round2": {
+  "pairs": 60,
+  "new_pairs": 22,
+  "rejudged_pairs": 38,
+  "consensus_up": 0,
+  "consensus_down": 1,
+  "changes": [
+   {
+    "query_id": "q02",
+    "doc_id": "bltlab/open-ner-core-types",
+    "before": 1,
+    "after": 0
+   }
+  ]
+ }
+}

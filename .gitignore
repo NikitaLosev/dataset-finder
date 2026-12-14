@@ -1,0 +1,12 @@
+.venv/
+cache/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw_api.jsonl.gz
+.gradio/
+slides/node_modules/
+slides/*.pdf
+slides/render/
+data/corpus_large.jsonl.gz
+.ruff_cache/

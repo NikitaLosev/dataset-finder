@@ -1,0 +1,409 @@
+{
+ "params": {
+  "nlist": 120,
+  "nprobe": 16,
+  "pq_m": 16,
+  "pq_k": 256,
+  "shortlist": 200,
+  "n_docs": 15000,
+  "dim": 384
+ },
+ "memory_bytes": {
+  "float32_vectors": 23040000,
+  "pq_codes": 240000,
+  "pq_codes_packed": 240000,
+  "ivf_centroids": 184320,
+  "pq_codebooks": 393216,
+  "ivf_lists": 60000,
+  "ivf_assignment": 120000,
+  "index_without_vectors": 877536
+ },
+ "cells": {
+  "min": 3,
+  "max": 291,
+  "mean": 125.0,
+  "empty": 0
+ },
+ "ivf_inertia": [],
+ "build_ms": {
+  "bm25": 935.6996249989606,
+  "dense_embeddings": 3102.2987499891315,
+  "ivf_pq": 134.03704098891467
+ },
+ "sets": {
+  "real": {
+   "flat": {
+    "recall@10": 1.0,
+    "scanned": 15000,
+    "ms": 0.6000888669708123,
+    "same_top10_as_exact": 1.0
+   },
+   "ivf": [
+    {
+     "nprobe": 1,
+     "recall@10": 0.6199999999999999,
+     "ms": 0.06957916678705563,
+     "scanned": 147.8
+    },
+    {
+     "nprobe": 2,
+     "recall@10": 0.7466666666666665,
+     "ms": 0.11161109917641927,
+     "scanned": 307.1333333333333
+    },
+    {
+     "nprobe": 4,
+     "recall@10": 0.8433333333333333,
+     "ms": 0.18322640001618615,
+     "scanned": 589.2666666666667
+    },
+    {
+     "nprobe": 8,
+     "recall@10": 0.9199999999999999,
+     "ms": 0.3179652664888029,
+     "scanned": 1116.6333333333334
+    },
+    {
+     "nprobe": 16,
+     "recall@10": 0.95,
+     "ms": 0.588074999783809,
+     "scanned": 2182.266666666667
+    },
+    {
+     "nprobe": 32,
+     "recall@10": 0.9766666666666666,
+     "ms": 1.1335764002675812,
+     "scanned": 4324.866666666667
+    },
+    {
+     "nprobe": 64,
+     "recall@10": 0.99,
+     "ms": 2.359177799856601,
+     "scanned": 8603.433333333332
+    },
+    {
+     "nprobe": 120,
+     "recall@10": 1.0,
+     "ms": 4.236830533288109,
+     "scanned": 15000.0
+    }
+   ],
+   "ivf_pq": [
+    {
+     "nprobe": 1,
+     "recall@10": 0.6199999999999999,
+     "ms": 0.21800139996533593,
+     "scanned": 147.8
+    },
+    {
+     "nprobe": 2,
+     "recall@10": 0.7466666666666665,
+     "ms": 0.2666555674901853,
+     "scanned": 307.1333333333333
+    },
+    {
+     "nprobe": 4,
+     "recall@10": 0.8433333333333333,
+     "ms": 0.30193056736607105,
+     "scanned": 589.2666666666667
+    },
+    {
+     "nprobe": 8,
+     "recall@10": 0.9133333333333333,
+     "ms": 0.3620236326241866,
+     "scanned": 1116.6333333333334
+    },
+    {
+     "nprobe": 16,
+     "recall@10": 0.9433333333333334,
+     "ms": 0.48484583385288715,
+     "scanned": 2182.266666666667
+    },
+    {
+     "nprobe": 32,
+     "recall@10": 0.9666666666666666,
+     "ms": 0.7237708331861844,
+     "scanned": 4324.866666666667
+    },
+    {
+     "nprobe": 64,
+     "recall@10": 0.98,
+     "ms": 1.185968067147769,
+     "scanned": 8603.433333333332
+    },
+    {
+     "nprobe": 120,
+     "recall@10": 0.9866666666666667,
+     "ms": 1.876611100548568,
+     "scanned": 15000.0
+    }
+   ],
+   "pq": [
+    {
+     "shortlist": 0,
+     "recall@10": 0.5466666666666666,
+     "ms": 1.623966666132522
+    },
+    {
+     "shortlist": 50,
+     "recall@10": 0.8966666666666666,
+     "ms": 1.6569319336364667
+    },
+    {
+     "shortlist": 200,
+     "recall@10": 0.9866666666666667,
+     "ms": 1.7262305336771533
+    },
+    {
+     "shortlist": 1000,
+     "recall@10": 1.0,
+     "ms": 2.1306013669042536
+    }
+   ]
+  },
+  "pseudo": {
+   "flat": {
+    "recall@10": 1.0,
+    "scanned": 15000,
+    "ms": 0.5789196660043672,
+    "same_top10_as_exact": 1.0
+   },
+   "ivf": [
+    {
+     "nprobe": 1,
+     "recall@10": 0.274,
+     "ms": 0.06814799999119714,
+     "scanned": 129.328
+    },
+    {
+     "nprobe": 2,
+     "recall@10": 0.3874,
+     "ms": 0.1034420839860104,
+     "scanned": 262.54
+    },
+    {
+     "nprobe": 4,
+     "recall@10": 0.49879999999999997,
+     "ms": 0.1698678340180777,
+     "scanned": 527.344
+    },
+    {
+     "nprobe": 8,
+     "recall@10": 0.626,
+     "ms": 0.2998738340102136,
+     "scanned": 1049.464
+    },
+    {
+     "nprobe": 16,
+     "recall@10": 0.7384,
+     "ms": 0.5586138340295292,
+     "scanned": 2085.476
+    },
+    {
+     "nprobe": 32,
+     "recall@10": 0.8496,
+     "ms": 1.0967209999798797,
+     "scanned": 4194.986
+    },
+    {
+     "nprobe": 64,
+     "recall@10": 0.9446000000000001,
+     "ms": 2.4563327499781735,
+     "scanned": 8424.184
+    },
+    {
+     "nprobe": 120,
+     "recall@10": 1.0,
+     "ms": 4.182942415995058,
+     "scanned": 15000.0
+    }
+   ],
+   "ivf_pq": [
+    {
+     "nprobe": 1,
+     "recall@10": 0.274,
+     "ms": 0.20870383403962478,
+     "scanned": 129.328
+    },
+    {
+     "nprobe": 2,
+     "recall@10": 0.3872,
+     "ms": 0.26093849999597296,
+     "scanned": 262.54
+    },
+    {
+     "nprobe": 4,
+     "recall@10": 0.4962,
+     "ms": 0.29812775005120784,
+     "scanned": 527.344
+    },
+    {
+     "nprobe": 8,
+     "recall@10": 0.6092000000000001,
+     "ms": 0.3566220839857124,
+     "scanned": 1049.464
+    },
+    {
+     "nprobe": 16,
+     "recall@10": 0.698,
+     "ms": 0.472979000012856,
+     "scanned": 2085.476
+    },
+    {
+     "nprobe": 32,
+     "recall@10": 0.7746000000000001,
+     "ms": 0.7068355000228621,
+     "scanned": 4194.986
+    },
+    {
+     "nprobe": 64,
+     "recall@10": 0.826,
+     "ms": 1.1669581679743715,
+     "scanned": 8424.184
+    },
+    {
+     "nprobe": 120,
+     "recall@10": 0.8422000000000001,
+     "ms": 1.889369333977811,
+     "scanned": 15000.0
+    }
+   ],
+   "pq": [
+    {
+     "shortlist": 0,
+     "recall@10": 0.366,
+     "ms": 1.608866332040634
+    },
+    {
+     "shortlist": 50,
+     "recall@10": 0.657,
+     "ms": 1.6413126660045236
+    },
+    {
+     "shortlist": 200,
+     "recall@10": 0.8422000000000001,
+     "ms": 1.7126100820023566
+    },
+    {
+     "shortlist": 1000,
+     "recall@10": 0.9586000000000001,
+     "ms": 2.116021834022831
+    }
+   ]
+  }
+ },
+ "pq_grid": [
+  {
+   "m": 4,
+   "k": 16,
+   "stored_bytes_per_vector": 4,
+   "packed_bytes_per_vector": 2.0,
+   "compression": 384.0,
+   "build_s": 0.5482030829880387,
+   "real recall@10 shortlist 0": 0.043333333333333335,
+   "real recall@10 shortlist 200": 0.4066666666666667,
+   "pseudo recall@10 shortlist 0": 0.0198,
+   "pseudo recall@10 shortlist 200": 0.17360000000000003
+  },
+  {
+   "m": 4,
+   "k": 256,
+   "stored_bytes_per_vector": 4,
+   "packed_bytes_per_vector": 4.0,
+   "compression": 384.0,
+   "build_s": 2.012017041997751,
+   "real recall@10 shortlist 0": 0.24666666666666662,
+   "real recall@10 shortlist 200": 0.8999999999999999,
+   "pseudo recall@10 shortlist 0": 0.1476,
+   "pseudo recall@10 shortlist 200": 0.5746
+  },
+  {
+   "m": 8,
+   "k": 16,
+   "stored_bytes_per_vector": 8,
+   "packed_bytes_per_vector": 4.0,
+   "compression": 192.0,
+   "build_s": 0.7590733750257641,
+   "real recall@10 shortlist 0": 0.09666666666666668,
+   "real recall@10 shortlist 200": 0.5966666666666665,
+   "pseudo recall@10 shortlist 0": 0.049400000000000006,
+   "pseudo recall@10 shortlist 200": 0.30440000000000006
+  },
+  {
+   "m": 8,
+   "k": 256,
+   "stored_bytes_per_vector": 8,
+   "packed_bytes_per_vector": 8.0,
+   "compression": 192.0,
+   "build_s": 3.6294242909934837,
+   "real recall@10 shortlist 0": 0.36666666666666664,
+   "real recall@10 shortlist 200": 0.9466666666666667,
+   "pseudo recall@10 shortlist 0": 0.2332,
+   "pseudo recall@10 shortlist 200": 0.6931999999999999
+  },
+  {
+   "m": 16,
+   "k": 16,
+   "stored_bytes_per_vector": 16,
+   "packed_bytes_per_vector": 8.0,
+   "compression": 96.0,
+   "build_s": 1.0613505829824135,
+   "real recall@10 shortlist 0": 0.23333333333333334,
+   "real recall@10 shortlist 200": 0.8133333333333332,
+   "pseudo recall@10 shortlist 0": 0.141,
+   "pseudo recall@10 shortlist 200": 0.5144
+  },
+  {
+   "m": 16,
+   "k": 256,
+   "stored_bytes_per_vector": 16,
+   "packed_bytes_per_vector": 16.0,
+   "compression": 96.0,
+   "build_s": 6.836049042001832,
+   "real recall@10 shortlist 0": 0.5466666666666666,
+   "real recall@10 shortlist 200": 0.9866666666666667,
+   "pseudo recall@10 shortlist 0": 0.366,
+   "pseudo recall@10 shortlist 200": 0.8422000000000001
+  },
+  {
+   "m": 32,
+   "k": 16,
+   "stored_bytes_per_vector": 32,
+   "packed_bytes_per_vector": 16.0,
+   "compression": 48.0,
+   "build_s": 1.5380571670248173,
+   "real recall@10 shortlist 0": 0.44999999999999996,
+   "real recall@10 shortlist 200": 0.9800000000000001,
+   "pseudo recall@10 shortlist 0": 0.29040000000000005,
+   "pseudo recall@10 shortlist 200": 0.7446
+  },
+  {
+   "m": 32,
+   "k": 256,
+   "stored_bytes_per_vector": 32,
+   "packed_bytes_per_vector": 32.0,
+   "compression": 48.0,
+   "build_s": 13.353113709017634,
+   "real recall@10 shortlist 0": 0.6966666666666667,
+   "real recall@10 shortlist 200": 1.0,
+   "pseudo recall@10 shortlist 0": 0.5296,
+   "pseudo recall@10 shortlist 200": 0.9544000000000001
+  }
+ ],
+ "boundary": {
+  "worst": {
+   "query_id": "q09",
+   "query": "detect toxic or hateful comments",
+   "doc_id": "mteb/toxic_conversations_50k",
+   "exact_rank": 3,
+   "cell_rank": 93,
+   "nprobe": 16,
+   "doc_to_own_centroid_l2sq": 0.4923577308654785,
+   "query_to_last_probed_centroid_l2sq": 1.2500157356262207,
+   "query_to_doc_cell_centroid_l2sq": 1.4821925163269043,
+   "query_to_doc_l2sq": 0.8087915182113647
+  },
+  "missed_by_cells": 15,
+  "total": 300
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "queries": 30,
+ "repeats_measured": 2,
+ "url": "http://127.0.0.1:7860/",
+ "compare_three_stages": {
+  "endpoint": "/compare",
+  "calls": 60,
+  "median_ms": 430.5712500063237,
+  "p90_ms": 563.0855539056938,
+  "p95_ms": 591.1360916448757,
+  "max_ms": 1019.3560420011636
+ },
+ "final_only": {
+  "endpoint": "/search_one",
+  "calls": 60,
+  "median_ms": 320.30454199411906,
+  "p90_ms": 387.7194714033977,
+  "p95_ms": 432.85537320334697,
+  "max_ms": 591.1409170075785
+ }
+}
